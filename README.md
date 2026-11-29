@@ -49,7 +49,7 @@ streamlit run app.py
 Pages: data exploration, preprocessing choices, model training and inference, evaluation.
 The app uses `data/polish_clean.csv.gz`, which the notebook creates in its last section.
 
-Deployed app: ADD YOUR STREAMLIT LINK HERE
+Deployed app: https://bankruptcy-ml-ahvzfdxpwyx9atfaqb4ijk.streamlit.app/Evaluation
 
 ## Method in brief
 - Removed 401 duplicate rows and dropped `Attr37` (44% missing).
