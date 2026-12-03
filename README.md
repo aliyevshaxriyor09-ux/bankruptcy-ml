@@ -67,3 +67,8 @@ may appear in both parts. See the report for the full discussion and ethical con
 
 ## Licence
 Code released under the MIT licence. The dataset is licensed separately under CC BY 4.0.
+
+## Reproducibility
+- Pinned dependencies: `requirements.txt` (pip) and `uv.lock` (native lock file).
+- With uv: `pip install uv`, then `uv sync` and `uv run streamlit run app.py`.
+- With Docker: `docker build -t bankruptcy-ml .` then `docker run -p 8501:8501 bankruptcy-ml`.
