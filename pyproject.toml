@@ -1,0 +1,17 @@
+[project]
+name = "bankruptcy-ml"
+version = "1.0.0"
+description = "Predicting company bankruptcy from financial ratios (MLDA CW1)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas==3.1.1",
+    "numpy==2.5.5",
+    "scikit-learn==1.9.1",
+    "imbalanced-learn==0.14.2",
+    "matplotlib==3.11.2",
+    "seaborn==0.13.2",
+    "streamlit==1.67.0",
+    "scipy==1.18.1",
+    "jupyter==1.1.1",
+]
